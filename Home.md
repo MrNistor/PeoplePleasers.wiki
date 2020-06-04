@@ -107,7 +107,9 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 * Nick Young
 
 **Reference:** 
-** Trailer​ **
+
+**Trailer​**
+
 **Screenshots​**
 
 
