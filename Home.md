@@ -100,11 +100,11 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 **Playtesting Report:** 
 
 **Credits:** 
-Alex Nistor
-Angie Tserenjav
-Jun Park
-Leighlyn Ha
-Nick Young
+* Alex Nistor
+* Angie Tserenjav
+* Jun Park
+* Leighlyn Ha
+* Nick Young
 
 **Reference:** 
 
