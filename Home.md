@@ -101,7 +101,7 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 
 **Credits:** 
 * Alex Nistor
-* Angie Tserenjav
+* Angie Tserenjav (angiets6@uw.edu) - UI of the game
 * Jun Park
 * Leighlyn Ha
 * Nick Young
