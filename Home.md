@@ -8,11 +8,22 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 **Credits:** 
 * Alex Nistor
 * Angie Tserenjav (angiets6@uw.edu) - UI of the game
-* Jun Park
+* Jun Park (jhpp114@uw.edu) - Development
 * Leighlyn Ha (kirby490@uw.edu)
 * Nick Young
 
 **References:** 
+font
+https://www.dafont.com/
+
+Bgm
+https://www.glitchthegame.com/downloads/
+
+main menu background image, tree asset, thanks for play scene image
+Jun H Park (created using software Figma)
+
+character and tower designed
+Leighlyn Ha
 
 **Trailer:​**
 
