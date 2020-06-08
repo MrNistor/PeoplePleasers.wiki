@@ -4,3 +4,4 @@
 
 ## Playtesting Reports
 [Prototype Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Prototype-Demo)
+[Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
