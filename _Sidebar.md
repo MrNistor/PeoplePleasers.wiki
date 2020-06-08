@@ -6,3 +6,5 @@
 * [Prototype Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Prototype-Demo)
 * [Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
+
+## [Presentation](https://github.com/MrNistor/PeoplePleasers/wiki/Presentation)
