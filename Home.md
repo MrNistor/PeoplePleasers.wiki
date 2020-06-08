@@ -26,7 +26,7 @@ Jun H Park (created using software Figma)
 character and tower designed
 Leighlyn Ha
 
-**Trailer:​**
+**[Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)​**
 
 **Screenshots:​**
 
