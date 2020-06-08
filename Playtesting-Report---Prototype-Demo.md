@@ -1,4 +1,4 @@
-# Game Testing Session 1
+# Game Testing Prototype: Session 1
 
 * Tester Name:Erica Ferguson
 * Test start time and test end time: 3:40 pm - 3:50 pm
