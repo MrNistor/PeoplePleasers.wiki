@@ -11,7 +11,7 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 * Alex Nistor (mrnistor@uw.edu)
 * Angie Tserenjav (angiets6@uw.edu) - UI of the game
 * Jun Park (jhpp114@uw.edu) - Development
-* Leighlyn Ha (kirby490@uw.edu)
+* Leighlyn Ha (kirby490@uw.edu) - UI of game, Bug fixes
 * Nick Young (nhyoung@uw.edu)
 
 **References:** 
