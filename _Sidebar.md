@@ -1,5 +1,7 @@
 ## [Home](https://github.com/MrNistor/PeoplePleasers/wiki)
 
+## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
+
 ## [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## Playtesting Reports
