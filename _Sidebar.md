@@ -15,4 +15,6 @@
 
 ## [Presentation](https://github.com/MrNistor/PeoplePleasers/wiki/Presentation)
 
+## Team Reflection
+
 ## [Source Code](https://github.com/MrNistor/PeoplePleasers)
