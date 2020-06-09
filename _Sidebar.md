@@ -2,6 +2,8 @@
 
 ## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
+## [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
+
 ## [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## Playtesting Reports
