@@ -12,3 +12,5 @@
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
 
 ## [Presentation](https://github.com/MrNistor/PeoplePleasers/wiki/Presentation)
+
+## [Source Code](https://github.com/MrNistor/PeoplePleasers)
