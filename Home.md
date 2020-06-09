@@ -29,8 +29,6 @@ character and tower designed
 Leighlyn Ha
 
 
-**Team Reflection​:**
-
 
 
 
