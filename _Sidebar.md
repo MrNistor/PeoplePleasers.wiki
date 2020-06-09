@@ -1,5 +1,7 @@
 ## [Home](https://github.com/MrNistor/PeoplePleasers/wiki)
 
+## Game Link
+
 ## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
 ## [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
