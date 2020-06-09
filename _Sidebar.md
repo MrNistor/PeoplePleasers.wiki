@@ -13,7 +13,7 @@
 * [Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
 
-## [Presentation](https://github.com/MrNistor/PeoplePleasers/wiki/Presentation)
+## [Presentation](https://www.youtube.com/watch?v=5oCA62FuV5I)
 
 ## [Team Reflection](https://github.com/MrNistor/PeoplePleasers/wiki/Team-Reflection)
 
