@@ -1,6 +1,6 @@
 ## [Home](https://github.com/MrNistor/PeoplePleasers/wiki)
 
-## Game Link
+## [Game Link](https://simmer.io/@kirby490/people-pleasers)
 
 ## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
