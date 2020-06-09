@@ -32,8 +32,6 @@ Leighlyn Ha
 
 **Source Code:**
 
-**Game Presentation:​** Presentation video here
-
 **Team Reflection​:**
 
 
