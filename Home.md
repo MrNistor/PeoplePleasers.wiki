@@ -16,7 +16,7 @@ People Pleasers is a single-player tower defense game mixed with a tycoon style 
 
 **6) References:** 
 
-***Font***
+*Font*
 https://www.dafont.com/
 
 ***Bgm***
