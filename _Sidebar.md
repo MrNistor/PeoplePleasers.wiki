@@ -6,7 +6,7 @@
 
 ## [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
 
-## [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
+## 2) [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## Playtesting Reports
 * [Prototype Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Prototype-Demo)
