@@ -2,7 +2,7 @@
 
 ## [Game Link](https://simmer.io/@kirby490/people-pleasers)
 
-## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
+## 7) [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
 ## 8) [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
 
