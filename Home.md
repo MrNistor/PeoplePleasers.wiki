@@ -1,7 +1,5 @@
 Welcome to the PeoplePleasers wiki!
 
-# 7) Watch Trailer [Here](https://www.youtube.com/watch?v=8bb-0PRyYnc)
-
 # 3) [Play Now](https://simmer.io/@kirby490/people-pleasers)
 
 **1) Description​:** <br>
