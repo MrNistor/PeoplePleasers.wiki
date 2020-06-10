@@ -1,7 +1,5 @@
 ## [Home](https://github.com/MrNistor/PeoplePleasers/wiki)
 
-## [Game Link](https://simmer.io/@kirby490/people-pleasers)
-
 ## 2) [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## 4) Playtesting Reports
