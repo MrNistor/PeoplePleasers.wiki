@@ -2,10 +2,6 @@
 
 ## [Game Link](https://simmer.io/@kirby490/people-pleasers)
 
-## 7) [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
-
-## 8) [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
-
 ## 2) [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## 4) Playtesting Reports
@@ -13,8 +9,12 @@
 * [Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
 
+## 7) [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
+
+## 8) [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
+
+## 9) [Source Code](https://github.com/MrNistor/PeoplePleasers)
+
 ## 11) [Presentation](https://www.youtube.com/watch?v=5oCA62FuV5I)
 
 ## 12) [Team Reflection](https://github.com/MrNistor/PeoplePleasers/wiki/Team-Reflection)
-
-## 9) [Source Code](https://github.com/MrNistor/PeoplePleasers)
