@@ -4,7 +4,7 @@
 
 ## [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
-## [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
+## 8) [Screenshots](https://github.com/MrNistor/PeoplePleasers/wiki/Screenshots)
 
 ## 2) [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
@@ -13,8 +13,8 @@
 * [Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
 
-## [Presentation](https://www.youtube.com/watch?v=5oCA62FuV5I)
+## 11) [Presentation](https://www.youtube.com/watch?v=5oCA62FuV5I)
 
-## [Team Reflection](https://github.com/MrNistor/PeoplePleasers/wiki/Team-Reflection)
+## 12) [Team Reflection](https://github.com/MrNistor/PeoplePleasers/wiki/Team-Reflection)
 
-## [Source Code](https://github.com/MrNistor/PeoplePleasers)
+## 9) [Source Code](https://github.com/MrNistor/PeoplePleasers)
