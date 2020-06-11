@@ -8,5 +8,6 @@
 ## Future Extensions
 * Add level select menu so players can choose which level to complete
 * Add a tower power level to indicate how fast a tower can restore a person's happiness
-* Maybe make an easy mode that shows the path people will take to make the game easier for beginners
 * Adding more levels that last much longer
+* Adding more types of people (with multiple needs) and towers (that fulfill multiple needs)
+* Adding a sandbox mode where players survive for as long as possible
