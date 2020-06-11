@@ -3,9 +3,10 @@
 ## 2) [Dev Log](https://github.com/MrNistor/PeoplePleasers/wiki/Development-Log)
 
 ## 4) Playtesting Reports
-* [Prototype Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Prototype-Demo)
+* [Digital Prototype Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Prototype-Demo)
 * [Alpha Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Alpha-Demo)
 * [Beta Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Beta-Demo)
+* [Final Playtest Report](https://github.com/MrNistor/PeoplePleasers/wiki/Playtesting-Report---Final-Demo)
 
 ## 7) [Trailer](https://www.youtube.com/watch?v=8bb-0PRyYnc)
 
