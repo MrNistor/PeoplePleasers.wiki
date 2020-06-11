@@ -7,7 +7,7 @@
 ![](https://github.com/MrNistor/PeoplePleasers/blob/master/Images/Tutorial.JPG)
 
 ## Using the Upgrade Menu
-![](https://github.com/MrNistor/PeoplePleasers/blob/master/Images/Upgrade Menu.JPG)
+![](https://github.com/MrNistor/PeoplePleasers/blob/master/Images/UpgradeMenu.JPG)
 
 ## Win Screen
 ![](https://github.com/MrNistor/PeoplePleasers/blob/master/Images/ss5.PNG)
