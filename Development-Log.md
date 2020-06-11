@@ -1,4 +1,4 @@
-# PeoplePleasers
+# People Pleasers
 The final project called "People Pleasers" for CSS 385
 
 Link to Trello Board: https://trello.com/b/FFqDZ4Wo/css-385-people-pleasers
